@@ -1,4 +1,4 @@
-### ## Portfolio de [Level sony]
+### ## Portfolio de Level sony
 ## Introduction
 Une brève introduction sur vous-même et vos intérêts en cybersécurité.
 Projets
